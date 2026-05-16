@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <defs>
+    <!-- Background gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#0B0B18"/>
+      <stop offset="100%" stop-color="#151538"/>
+    </linearGradient>
+
+    <!-- Main brand gradient (purple → blue) -->
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#00d0ff"/>
+    </linearGradient>
+
+    <!-- Subtle card overlay gradient -->
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#8B5CF6" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#00CFFF" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <!-- Radial glow for orbs -->
+    <radialGradient id="orbPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   stop-color="#8B5CF6" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   stop-color="#00CFFF" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#00CFFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Clip path for rounded card -->
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="400" height="500" rx="24" ry="24"/>
+    </clipPath>
+
+    <!-- Filter: glow blur -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softBlur">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <!-- Card background -->
+  <rect width="400" height="500" rx="24" ry="24" fill="url(#bgGrad)"/>
+  <rect width="400" height="500" rx="24" ry="24" fill="url(#cardGrad)"/>
+
+  <!-- Ambient orbs (blurred) -->
+  <ellipse cx="330" cy="80"  rx="140" ry="140" fill="url(#orbPurple)" filter="url(#softBlur)" clip-path="url(#cardClip)"/>
+  <ellipse cx="70"  cy="420" rx="120" ry="120" fill="url(#orbBlue)"   filter="url(#softBlur)" clip-path="url(#cardClip)"/>
+
+  <!-- Border -->
+  <rect x="0.5" y="0.5" width="399" height="499" rx="23.5" ry="23.5" fill="none" stroke="url(#brandGrad)" stroke-opacity="0.25" stroke-width="1"/>
+
+  <!-- ── Avatar placeholder circle ── -->
+  <!-- Outer decorative ring -->
+  <circle cx="200" cy="185" r="110" fill="none" stroke="url(#brandGrad)" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="4 6"/>
+  <!-- Inner ring -->
+  <circle cx="200" cy="185" r="90"  fill="none" stroke="url(#brandGrad)" stroke-opacity="0.15" stroke-width="1"/>
+  <!-- Avatar bg -->
+  <circle cx="200" cy="185" r="75" fill="#0F0F20"/>
+  <circle cx="200" cy="185" r="75" fill="url(#cardGrad)"/>
+  <circle cx="200" cy="185" r="75" fill="none" stroke="url(#brandGrad)" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- Person silhouette (head + body) -->
+  <!-- Head -->
+  <circle cx="200" cy="162" r="26" fill="url(#brandGrad)" opacity="0.35"/>
+  <!-- Body / shoulders -->
+  <path d="M152,230 Q152,200 200,200 Q248,200 248,230 L248,250 Q200,270 152,250 Z" fill="url(#brandGrad)" opacity="0.25"/>
+
+  <!-- Orbit dot — top -->
+  <circle cx="200" cy="75" r="5" fill="#8B5CF6" filter="url(#glow)" opacity="0.9"/>
+  <!-- Orbit dot — right -->
+  <circle cx="310" cy="185" r="4" fill="#00CFFF" filter="url(#glow)" opacity="0.9"/>
+
+  <!-- ── Initials "NA" text ── -->
+  <!-- Using a gradient text effect via rect + clip -->
+  <text x="200" y="200" text-anchor="middle" dominant-baseline="middle"
+        font-family="'Orbitron', 'Segoe UI', sans-serif"
+        font-size="52" font-weight="900"
+        fill="url(#brandGrad)" opacity="0.9"
+        letter-spacing="4">NA</text>
+
+  <!-- ── Bottom info area ── -->
+  <!-- Separator line -->
+  <line x1="40" y1="300" x2="360" y2="300" stroke="url(#brandGrad)" stroke-opacity="0.2" stroke-width="1"/>
+
+  <!-- Name text -->
+  <text x="200" y="340" text-anchor="middle"
+        font-family="'Syne', 'Segoe UI', sans-serif"
+        font-size="22" font-weight="800"
+        fill="#F1F0FF" letter-spacing="1">Nithin Adith</text>
+
+  <!-- Role text — gradient simulation via two overlapping texts -->
+  <text x="200" y="368" text-anchor="middle"
+        font-family="'Orbitron', 'Segoe UI', sans-serif"
+        font-size="9" font-weight="400"
+        fill="#8B5CF6" letter-spacing="5" opacity="0.9">FRONTEND WEB DESIGNER</text>
+
+  <!-- Status pill -->
+  <rect x="130" y="390" width="140" height="28" rx="14" ry="14"
+        fill="none" stroke="url(#brandGrad)" stroke-opacity="0.3" stroke-width="1"/>
+  <rect x="130" y="390" width="140" height="28" rx="14" ry="14"
+        fill="#8B5CF6" fill-opacity="0.08"/>
+
+  <!-- Status dot -->
+  <circle cx="152" cy="404" r="4" fill="#00CFFF" opacity="0.9">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="213" y="409" text-anchor="middle" dominant-baseline="middle"
+        font-family="'Syne', 'Segoe UI', sans-serif"
+        font-size="9" font-weight="600"
+        fill="#C4B5FD" letter-spacing="2">AVAILABLE</text>
+
+  <!-- Corner accent lines -->
+  <line x1="20" y1="20" x2="50" y2="20" stroke="url(#brandGrad)" stroke-opacity="0.5" stroke-width="1.5"/>
+  <line x1="20" y1="20" x2="20" y2="50" stroke="url(#brandGrad)" stroke-opacity="0.5" stroke-width="1.5"/>
+  <line x1="380" y1="20" x2="350" y2="20" stroke="url(#brandGrad)" stroke-opacity="0.5" stroke-width="1.5"/>
+  <line x1="380" y1="20" x2="380" y2="50" stroke="url(#brandGrad)" stroke-opacity="0.5" stroke-width="1.5"/>
+  <line x1="20" y1="480" x2="50" y2="480" stroke="url(#brandGrad)" stroke-opacity="0.5" stroke-width="1.5"/>
+  <line x1="20" y1="480" x2="20" y2="450" stroke="url(#brandGrad)" stroke-opacity="0.5" stroke-width="1.5"/>
+  <line x1="380" y1="480" x2="350" y2="480" stroke="url(#brandGrad)" stroke-opacity="0.5" stroke-width="1.5"/>
+  <line x1="380" y1="480" x2="380" y2="450" stroke="url(#brandGrad)" stroke-opacity="0.5" stroke-width="1.5"/>
+
+  <!-- Small decorative dots -->
+  <circle cx="36"  cy="460" r="2" fill="#8B5CF6" opacity="0.4"/>
+  <circle cx="364" cy="460" r="2" fill="#00CFFF"  opacity="0.4"/>
+  <circle cx="36"  cy="40"  r="2" fill="#00CFFF"  opacity="0.4"/>
+  <circle cx="364" cy="40"  r="2" fill="#8B5CF6"  opacity="0.4"/>
+</svg>

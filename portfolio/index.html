@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nithin Adith — Frontend Web Designer & Developer. Crafting immersive digital experiences.">
+    <meta name="keywords" content="web designer, frontend developer, UI/UX, portfolio, Nithin Adith">
+    <meta name="author" content="Nithin Adith">
+    <title>Nithin Adith | Frontend Web Designer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- ★ External Stylesheet ★ -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Scroll progress bar -->
+<div id="prog-bar"></div>
+
+<!-- Custom cursor -->
+<div id="cur-dot"></div>
+<div id="cur-ring"></div>
+
+<!-- ═══════════════════════════════
+     LOADER
+═══════════════════════════════ -->
+<div id="loader">
+    <div class="ld-logo">NA</div>
+    <div class="ld-track">
+        <div class="ld-fill" id="ldFill"></div>
+    </div>
+    <div class="ld-count" id="ldCount">000</div>
+</div>
+
+
+<!-- ═══════════════════════════════
+     NAVBAR
+═══════════════════════════════ -->
+<nav id="nav">
+    <div class="nav-wrap">
+        <a href="#hero" class="nav-logo">NITHIN.DEV</a>
+
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#certs">Certs</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="nav-btn">Let's Talk</a>
+
+        <div class="hamburger" id="hbg">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</nav>
+
+<!-- Mobile menu overlay -->
+<div class="mob-menu" id="mobMenu">
+    <div class="mob-close" id="mobClose"><i class="fas fa-times"></i></div>
+    <a href="#about"    class="mob-link">About</a>
+    <a href="#skills"   class="mob-link">Skills</a>
+    <a href="#projects" class="mob-link">Projects</a>
+    <a href="#services" class="mob-link">Services</a>
+    <a href="#certs"    class="mob-link">Certs</a>
+    <a href="#contact"  class="mob-link">Contact</a>
+</div>
+
+
+<!-- ═══════════════════════════════
+     HERO SECTION
+═══════════════════════════════ -->
+<section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+
+    <div class="container">
+        <div class="hero-grid">
+
+            <!-- Left: Text -->
+            <div class="hero-txt">
+                <div class="hero-badge">
+                    <span class="bdot"></span>
+                    Available for Opportunities
+                </div>
+
+                <h1 class="hero-name" id="heroName"></h1>
+                <p class="hero-role">Frontend Web Designer</p>
+                <p class="hero-desc">
+                    Crafting <em>immersive digital experiences</em> that blend bold aesthetics
+                    with clean, purposeful code — turning imagination into
+                    <em>visually stunning web realities</em>.
+                </p>
+
+                <div class="hero-btns">
+                    <a href="#projects" class="btn-p">
+                        <i class="fas fa-eye"></i> View My Work
+                    </a>
+                    <a href="#contact" class="btn-s">
+                        <i class="fas fa-paper-plane"></i> Get in Touch
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right: Profile visual -->
+            <div class="hero-visual">
+                <div class="profile-wrap">
+                    <div class="ring-outer"></div>
+                    <div class="ring-mid"></div>
+
+                    <div class="profile-img">
+                        <!--
+                            TO USE YOUR REAL PHOTO:
+                            1. Place your photo inside the images/ folder (e.g. images/profile.jpg)
+                            2. Replace the <div class="profile-initials"> below with:
+                               <img src="images/profile.jpg" alt="Nithin Adith">
+                        -->
+                        <img src="profile11.jpeg" alt="Nithin Adith">
+                    </div>
+
+                    <div class="p-badge p-badge-1">
+                        <i class="fas fa-code" style="margin-right:6px;font-size:.7rem"></i>HTML &amp; CSS
+                    </div>
+                    <div class="p-badge p-badge-2">
+                        <i class="fas fa-palette" style="margin-right:6px;font-size:.7rem"></i>UI / UX
+                    </div>
+                    <div class="p-badge p-badge-3">
+                        <i class="fas fa-rocket" style="margin-right:6px;font-size:.7rem;color:var(--blue)"></i>Fresher · Dreamer
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="scroll-hint">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+
+<!-- ═══════════════════════════════
+     ABOUT SECTION
+═══════════════════════════════ -->
+<section id="about">
+    <div class="container">
+        <div class="about-grid">
+
+            <!-- Left: Photo -->
+            <div class="about-vis rv-l">
+                <div class="about-img-wrap">
+                    <!--
+                        TO USE YOUR REAL PHOTO:
+                        Replace the entire .about-placeholder div below with:
+                        <img src="images/profile.jpg" alt="Nithin Adith" class="about-real-img">
+
+                        OR use the SVG placeholder:
+                        <img src="images/profile-placeholder.svg" alt="Nithin Adith" class="about-real-img">
+                    -->
+                    <div class="about-placeholder">
+                        <img src="profilereall1.0.jpeg" alt="Nithin Adith" class="about-real-img">
+                        <div class="ph-inner">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exp-card">
+                    <div class="exp-num">∞</div>
+                    <div class="exp-lbl">Passion Level</div>
+                </div>
+            </div>
+
+            <!-- Right: Text -->
+            <div class="about-body">
+                <p class="section-eyebrow rv">
+                    <i class="fas fa-circle" style="font-size:.38rem"></i>About Me
+                </p>
+                <h2 class="section-title rv d1">
+                    Turning <span class="g-text">Vision</span><br>Into Reality
+                </h2>
+                <p class="rv d2">
+                    Hey! I'm <strong>Nithin Adith</strong>, a passionate frontend web designer on a journey
+                    to create beautiful, functional, and user-centered digital experiences.
+                    I'm actively learning and building my craft in web design and development.
+                </p>
+                <p class="rv d3">
+                    My focus lies in <strong>UI/UX design principles</strong>, writing clean semantic HTML &amp; CSS,
+                    and adding interactivity with JavaScript. I believe great design is
+                    <strong>problem-solving through aesthetics</strong> — making complex things feel simple and beautiful.
+                </p>
+                <p class="rv d4">
+                    I'm excited to collaborate, learn from real-world projects, and grow in the web design
+                    industry. <strong>Every line of code</strong> is a step forward in building something remarkable.
+                </p>
+
+                <div class="about-stats rv d5">
+                    <div>
+                        <div class="stat-num">5+</div>
+                        <div class="stat-lbl">Projects Built</div>
+                    </div>
+                    <div>
+                        <div class="stat-num">6+</div>
+                        <div class="stat-lbl">Skills Learning</div>
+                    </div>
+                    <div>
+                        <div class="stat-num">∞</div>
+                        <div class="stat-lbl">Ideas in Mind</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+
+<!-- ═══════════════════════════════
+     SKILLS SECTION
+═══════════════════════════════ -->
+<section id="skills">
+    <div class="container">
+
+        <div class="skills-hd">
+            <p class="section-eyebrow rv">
+                <i class="fas fa-circle" style="font-size:.38rem"></i>Tech Stack
+            </p>
+            <h2 class="section-title rv d1">Skills &amp; <span class="g-text">Expertise</span></h2>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="sk-card rv d1">
+                <div class="sk-ico ico-html"><i class="fab fa-html5"></i></div>
+                <div class="sk-name">HTML5</div>
+                <div class="sk-desc">Semantic markup, accessibility-first structure, SEO-friendly code.</div>
+                <div class="sk-bar-wrap"><div class="sk-bar" data-w="85"></div></div>
+                <div class="sk-pct">85%</div>
+            </div>
+
+            <div class="sk-card rv d2">
+                <div class="sk-ico ico-css"><i class="fab fa-css3-alt"></i></div>
+                <div class="sk-name">CSS3</div>
+                <div class="sk-desc">Flexbox, Grid, animations, glassmorphism, custom properties.</div>
+                <div class="sk-bar-wrap"><div class="sk-bar" data-w="80"></div></div>
+                <div class="sk-pct">80%</div>
+            </div>
+
+            <div class="sk-card rv d3">
+                <div class="sk-ico ico-js"><i class="fab fa-js-square"></i></div>
+                <div class="sk-name">JavaScript</div>
+                <div class="sk-desc">DOM manipulation, events, animations, and interactive UIs.</div>
+                <div class="sk-bar-wrap"><div class="sk-bar" data-w="60"></div></div>
+                <div class="sk-pct">60%</div>
+            </div>
+
+            <div class="sk-card rv d1">
+                <div class="sk-ico ico-rwd"><i class="fas fa-mobile-alt"></i></div>
+                <div class="sk-name">Responsive Design</div>
+                <div class="sk-desc">Mobile-first approach, fluid layouts, and adaptive components.</div>
+                <div class="sk-bar-wrap"><div class="sk-bar" data-w="80"></div></div>
+                <div class="sk-pct">80%</div>
+            </div>
+
+            <div class="sk-card rv d2">
+                <div class="sk-ico ico-ui"><i class="fas fa-vector-square"></i></div>
+                <div class="sk-name">UI/UX Basics</div>
+                <div class="sk-desc">Design principles, color theory, typography, user flow.</div>
+                <div class="sk-bar-wrap"><div class="sk-bar" data-w="70"></div></div>
+                <div class="sk-pct">70%</div>
+            </div>
+
+            <div class="sk-card rv d3">
+                <div class="sk-ico ico-git"><i class="fab fa-github"></i></div>
+                <div class="sk-name">GitHub</div>
+                <div class="sk-desc">Version control, repositories, commits, project management.</div>
+                <div class="sk-bar-wrap"><div class="sk-bar" data-w="65"></div></div>
+                <div class="sk-pct">65%</div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+
+<!-- ═══════════════════════════════
+     PROJECTS SECTION
+═══════════════════════════════ -->
+<section id="projects">
+    <div class="container">
+
+        <div class="proj-hd">
+            <div>
+                <p class="section-eyebrow rv">
+                    <i class="fas fa-circle" style="font-size:.38rem"></i>My Work
+                </p>
+                <h2 class="section-title rv d1">Selected <span class="g-text">Projects</span></h2>
+            </div>
+            <p class="section-sub rv d2" style="max-width:340px;font-size:.9rem;">
+                A curated selection showcasing my growth as a frontend developer &amp; designer.
+            </p>
+        </div>
+
+        <div class="proj-grid">
+
+            <!-- 1. Ecommerce (Featured — spans 2 cols) -->
+            <div class="proj-card rv d1">
+                <div class="proj-prev">
+                    <div class="mock mock-ecom">
+                        <div class="mock-ui">
+                            <div class="mb l"></div>
+                            <div class="mb m ab"></div>
+                            <div class="m-grid" style="grid-template-columns:repeat(4,1fr)">
+                                <div class="mc"></div><div class="mc"></div>
+                                <div class="mc"></div><div class="mc"></div>
+                                <div class="mc"></div><div class="mc"></div>
+                                <div class="mc"></div><div class="mc"></div>
+                            </div>
+                        </div>
+                        <div class="mock-label">
+                            <h3>SHOPIFY</h3>
+                            <p>Premium Ecommerce Experience</p>
+                        </div>
+                    </div>
+                    <div class="proj-ov"><a href="#" class="ov-btn">View Project</a></div>
+                </div>
+                <div class="proj-info">
+                    <div class="proj-tags">
+                        <span class="proj-tag">HTML</span>
+                        <span class="proj-tag">CSS</span>
+                        <span class="proj-tag">JavaScript</span>
+                        <span class="proj-tag">Responsive</span>
+                    </div>
+                    <div class="proj-name">Ecommerce Website</div>
+                    <div class="proj-desc">A fully responsive ecommerce UI with product grid, cart interactions, and smooth animations.</div>
+                </div>
+            </div>
+
+            <!-- 2. Landing Page -->
+            <div class="proj-card rv d2">
+                <div class="proj-prev">
+                    <div class="mock mock-land">
+                        <div class="mock-ui">
+                            <div class="mb s ap"></div>
+                            <div style="flex:1"></div>
+                            <div class="mb m"></div>
+                            <div class="mb s ab"></div>
+                        </div>
+                        <div class="mock-label">
+                            <h3>LAUNCH</h3>
+                            <p>Modern SaaS Landing</p>
+                        </div>
+                    </div>
+                    <div class="proj-ov"><a href="#" class="ov-btn">View Project</a></div>
+                </div>
+                <div class="proj-info">
+                    <div class="proj-tags">
+                        <span class="proj-tag">HTML</span>
+                        <span class="proj-tag">CSS</span>
+                        <span class="proj-tag">Animations</span>
+                    </div>
+                    <div class="proj-name">Modern Landing Page</div>
+                    <div class="proj-desc">A stunning SaaS-style landing page with hero animations and gradient effects.</div>
+                </div>
+            </div>
+
+            <!-- 3. Portfolio -->
+            <div class="proj-card rv d3">
+                <div class="proj-prev">
+                    <div class="mock mock-port">
+                        <div class="mock-ui">
+                            <div class="mb l"></div>
+                            <div class="mb m ap"></div>
+                            <div style="flex:1"></div>
+                            <div class="mb s"></div>
+                        </div>
+                        <div class="mock-label">
+                            <h3>FOLIO</h3>
+                            <p>Portfolio Design</p>
+                        </div>
+                    </div>
+                    <div class="proj-ov"><a href="#" class="ov-btn">View Project</a></div>
+                </div>
+                <div class="proj-info">
+                    <div class="proj-tags">
+                        <span class="proj-tag">HTML</span>
+                        <span class="proj-tag">CSS</span>
+                        <span class="proj-tag">JS</span>
+                    </div>
+                    <div class="proj-name">Portfolio Website</div>
+                    <div class="proj-desc">A creative personal portfolio showcasing skills and work in an immersive layout.</div>
+                </div>
+            </div>
+
+            <!-- 4. Login Page -->
+            <div class="proj-card rv d1">
+                <div class="proj-prev">
+                    <div class="mock mock-login">
+                        <div class="mock-label" style="top:30%">
+                            <h3>AUTH</h3>
+                            <p>Login UI Design</p>
+                        </div>
+                        <div class="mock-login-form">
+                            <div class="mlf-bar"></div>
+                            <div class="mlf-bar"></div>
+                            <div class="mlf-btn"></div>
+                        </div>
+                    </div>
+                    <div class="proj-ov"><a href="#" class="ov-btn">View Project</a></div>
+                </div>
+                <div class="proj-info">
+                    <div class="proj-tags">
+                        <span class="proj-tag">CSS</span>
+                        <span class="proj-tag">Glassmorphism</span>
+                        <span class="proj-tag">UI</span>
+                    </div>
+                    <div class="proj-name">Login Page UI</div>
+                    <div class="proj-desc">A premium glassmorphism login UI with elegant form design and micro-animations.</div>
+                </div>
+            </div>
+
+            <!-- 5. Fashion Store -->
+            <div class="proj-card rv d2">
+                <div class="proj-prev">
+                    <div class="mock mock-fashion">
+                        <div class="fashion-grid">
+                            <div class="fg-cell"></div><div class="fg-cell"></div>
+                            <div class="fg-cell"></div><div class="fg-cell"></div>
+                            <div class="fg-cell"></div><div class="fg-cell"></div>
+                        </div>
+                        <div class="mock-label">
+                            <h3 style="background:linear-gradient(135deg,#ff6b9d,#c44569);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">LUXE</h3>
+                            <p>Fashion Store UI</p>
+                        </div>
+                    </div>
+                    <div class="proj-ov"><a href="#" class="ov-btn">View Project</a></div>
+                </div>
+                <div class="proj-info">
+                    <div class="proj-tags">
+                        <span class="proj-tag">HTML</span>
+                        <span class="proj-tag">CSS</span>
+                        <span class="proj-tag">Responsive</span>
+                    </div>
+                    <div class="proj-name">Fashion Store Website</div>
+                    <div class="proj-desc">An elegant fashion ecommerce UI with editorial aesthetics and smooth interactions.</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+
+<!-- ═══════════════════════════════
+     SERVICES SECTION
+═══════════════════════════════ -->
+<section id="services">
+    <div class="container">
+        <div class="svc-layout">
+
+            <div class="svc-intro">
+                <p class="section-eyebrow rv">
+                    <i class="fas fa-circle" style="font-size:.38rem"></i>What I Do
+                </p>
+                <h2 class="section-title rv d1">Services I <span class="g-text">Offer</span></h2>
+                <p class="rv d2">
+                    I craft thoughtful, user-centered web experiences that balance beautiful design
+                    with clean, performant code.
+                </p>
+                <a href="#contact" class="btn-p rv d3">
+                    <i class="fas fa-rocket"></i> Start a Project
+                </a>
+            </div>
+
+            <div class="svc-grid">
+
+                <div class="svc-card rv d1">
+                    <div class="svc-num">01</div>
+                    <div class="svc-ico"><i class="fas fa-laptop-code"></i></div>
+                    <div class="svc-name">Web Design</div>
+                    <div class="svc-desc">Visually stunning, modern websites built with attention to detail, aesthetics, and user experience.</div>
+                </div>
+
+                <div class="svc-card rv d2">
+                    <div class="svc-num">02</div>
+                    <div class="svc-ico"><i class="fas fa-rocket"></i></div>
+                    <div class="svc-name">Landing Page Design</div>
+                    <div class="svc-desc">High-impact landing pages crafted to capture attention and drive meaningful conversions.</div>
+                </div>
+
+                <div class="svc-card rv d3">
+                    <div class="svc-num">03</div>
+                    <div class="svc-ico"><i class="fas fa-mobile-screen-button"></i></div>
+                    <div class="svc-name">Responsive Websites</div>
+                    <div class="svc-desc">Mobile-first development ensuring pixel-perfect display across every screen size.</div>
+                </div>
+
+                <div class="svc-card rv d4">
+                    <div class="svc-num">04</div>
+                    <div class="svc-ico"><i class="fas fa-pen-nib"></i></div>
+                    <div class="svc-name">UI Design</div>
+                    <div class="svc-desc">Beautiful, intuitive UI components and design systems with cohesive, consistent aesthetics.</div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+
+<!-- ═══════════════════════════════
+     CERTIFICATIONS SECTION
+═══════════════════════════════ -->
+<section id="certs">
+    <div class="container">
+
+        <div class="certs-hd">
+            <p class="section-eyebrow rv">
+                <i class="fas fa-circle" style="font-size:.38rem"></i>Credentials
+            </p>
+            <h2 class="section-title rv d1">My <span class="g-text">Certifications</span></h2>
+            <div class="rv d2" style="display:flex;justify-content:center;margin-top:12px;">
+                <div class="cert-count-badge">
+                    <i class="fas fa-certificate"></i>
+                    <strong>7</strong>&nbsp;Certifications Earned
+                </div>
+            </div>
+        </div>
+
+        <!-- Featured Certificate -->
+        <div class="cert-featured rv d1">
+            <div class="cert-shimmer"></div>
+            <div class="cf-left">
+                <div class="cf-badge"><i class="fab fa-html5"></i></div>
+                <div>
+                    <div class="cf-tag">
+                        <i class="fas fa-star" style="font-size:.55rem"></i> Featured Certificate
+                    </div>
+                    <div class="cf-title">HTML Fundamentals Certification</div>
+                    <div class="cf-provider">
+                        <i class="fas fa-building" style="font-size:.75rem;color:var(--purple-lt)"></i>
+                        &nbsp;freeCodeCamp / SoloLearn · Issued Jan 2025
+                    </div>
+                    <div class="cf-date">
+                        <i class="fas fa-shield-halved" style="color:var(--blue);font-size:.7rem"></i>
+                        &nbsp;Credential ID: NA-HTML-2025-001
+                    </div>
+                </div>
+            </div>
+            <div class="cf-right">
+                <a href="#" class="btn-p" style="font-size:.8rem;padding:13px 28px;">
+                    <i class="fas fa-external-link-alt"></i> View Certificate
+                </a>
+            </div>
+        </div>
+
+        <!-- Certificate Cards Grid -->
+        <div class="certs-grid">
+
+            <div class="cert-card ac-css rv d1">
+                <div class="cc-top">
+                    <div class="cc-ico-wrap"><i class="fab fa-css3-alt"></i></div>
+                    <div class="cc-verified"><i class="fas fa-circle-check"></i> Verified</div>
+                </div>
+                <div class="cc-title">Advanced CSS Certification</div>
+                <div class="cc-provider"><i class="fas fa-graduation-cap"></i>Udemy · CSS Mastery Course</div>
+                <div class="cc-meta">
+                    <div class="cc-date"><i class="fas fa-calendar-days"></i>Issued · Feb 2025</div>
+                    <a href="#" class="cc-btn">View <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="cert-card ac-js rv d2">
+                <div class="cc-top">
+                    <div class="cc-ico-wrap"><i class="fab fa-js-square"></i></div>
+                    <div class="cc-verified"><i class="fas fa-circle-check"></i> Verified</div>
+                </div>
+                <div class="cc-title">JavaScript Basics Certification</div>
+                <div class="cc-provider"><i class="fas fa-graduation-cap"></i>freeCodeCamp · JS Algorithms</div>
+                <div class="cc-meta">
+                    <div class="cc-date"><i class="fas fa-calendar-days"></i>Issued · Mar 2025</div>
+                    <a href="#" class="cc-btn">View <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="cert-card ac-rwd rv d3">
+                <div class="cc-top">
+                    <div class="cc-ico-wrap"><i class="fas fa-mobile-screen-button"></i></div>
+                    <div class="cc-verified"><i class="fas fa-circle-check"></i> Verified</div>
+                </div>
+                <div class="cc-title">Responsive Web Design Certification</div>
+                <div class="cc-provider"><i class="fas fa-graduation-cap"></i>freeCodeCamp · Official Cert</div>
+                <div class="cc-meta">
+                    <div class="cc-date"><i class="fas fa-calendar-days"></i>Issued · Apr 2025</div>
+                    <a href="#" class="cc-btn">View <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="cert-card ac-ui rv d1">
+                <div class="cc-top">
+                    <div class="cc-ico-wrap"><i class="fas fa-pen-ruler"></i></div>
+                    <div class="cc-verified"><i class="fas fa-circle-check"></i> Verified</div>
+                </div>
+                <div class="cc-title">UI/UX Design Fundamentals</div>
+                <div class="cc-provider"><i class="fas fa-graduation-cap"></i>Google UX Design · Coursera</div>
+                <div class="cc-meta">
+                    <div class="cc-date"><i class="fas fa-calendar-days"></i>Issued · May 2025</div>
+                    <a href="#" class="cc-btn">View <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="cert-card ac-git rv d2">
+                <div class="cc-top">
+                    <div class="cc-ico-wrap"><i class="fab fa-github"></i></div>
+                    <div class="cc-verified"><i class="fas fa-circle-check"></i> Verified</div>
+                </div>
+                <div class="cc-title">Git &amp; GitHub Essentials</div>
+                <div class="cc-provider"><i class="fas fa-graduation-cap"></i>GitHub Skills · Official</div>
+                <div class="cc-meta">
+                    <div class="cc-date"><i class="fas fa-calendar-days"></i>Issued · Jun 2025</div>
+                    <a href="#" class="cc-btn">View <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="cert-card ac-fe rv d3">
+                <div class="cc-top">
+                    <div class="cc-ico-wrap"><i class="fas fa-code"></i></div>
+                    <div class="cc-verified"><i class="fas fa-circle-check"></i> Verified</div>
+                </div>
+                <div class="cc-title">Frontend Development Beginner Certificate</div>
+                <div class="cc-provider"><i class="fas fa-graduation-cap"></i>The Odin Project · Full Course</div>
+                <div class="cc-meta">
+                    <div class="cc-date"><i class="fas fa-calendar-days"></i>Issued · Jul 2025</div>
+                    <a href="#" class="cc-btn">View <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+
+<!-- ═══════════════════════════════
+     CONTACT SECTION
+═══════════════════════════════ -->
+<section id="contact">
+    <div class="container">
+        <div class="contact-inner">
+            <p class="section-eyebrow rv">
+                <i class="fas fa-circle" style="font-size:.38rem"></i>Get in Touch
+            </p>
+            <h2 class="section-title rv d1">Let's <span class="g-text">Connect</span></h2>
+            <p class="contact-sub rv d2">
+                Open to freelance projects, collaborations, and opportunities to learn.
+                Let's build something amazing together.
+            </p>
+
+            <div class="contact-grid rv d3">
+
+                <a href="https://mail.google.com/mail/u/1/#inbox" class="c-card">
+                    <div class="c-ico ci-em"><i class="fas fa-envelope"></i></div>
+                    <div>
+                        <div class="c-plat">gmail</div>
+                        <div class="c-hand">nithinadithss@gmail.com</div>
+                    </div>
+                    <i class="fas fa-arrow-right c-arr"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/nithin-adith-s-s-" target="_blank" class="c-card">
+                    <div class="c-ico ci-li"><i class="fab fa-linkedin-in"></i></div>
+                    <div>
+                        <div class="c-plat">LinkedIn</div>
+                        <div class="c-hand">in/Nithin Adith S.S</div>
+                    </div>
+                    <i class="fas fa-arrow-right c-arr"></i>
+                </a>
+
+                <a href="https://wa.me/qr/JSPQJULFVQZSA1" target="_blank" class="c-card">
+                    <div class="c-ico ci-gh"><i class="fab fa-whatsapp"></i></div>
+                    <div>
+                        <div class="c-plat">Whatsapp</div>
+                        <div class="c-hand">9488862232</div>
+                    </div>
+                    <i class="fas fa-arrow-right c-arr"></i>
+                </a>
+
+                <a href="https://instagram.com/nithinadit" target="_blank" class="c-card">
+                    <div class="c-ico ci-ig"><i class="fab fa-instagram"></i></div>
+                    <div>
+                        <div class="c-plat">Instagram</div>
+                        <div class="c-hand">@nithinadit</div>
+                    </div>
+                    <i class="fas fa-arrow-right c-arr"></i>
+                </a>
+
+            </div>
+
+            <p class="contact-note rv d4">
+                Prefer gmail ? Reach me directly at
+                <a href="https://mail.google.com/mail/u/1/#inbox" target="_blank">nithinadithss@gmail.com</a>
+                <p class="contact-note rv d4">
+                Prefer contact ? Reach me directly at
+                <a href="9488862232" target="_blank">9488862232</a>
+            </p>
+        </div>
+    </div>
+</section>
+
+
+<!-- ═══════════════════════════════
+     FOOTER
+═══════════════════════════════ -->
+<footer>
+    <div class="container">
+        <div class="foot-wrap">
+            <div class="foot-logo">NITHIN.DEV</div>
+            <div class="foot-copy">
+                Designed &amp; Crafted with <span>♥</span> by Nithin Adith &copy; 2025
+            </div>
+            <div class="foot-socials">
+                <a href="https://mail.google.com/mail/u/1/#inbox" class="soc-lnk" title="Gmail">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/nithin-adith-s-s-" target="_blank" class="soc-lnk" title="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://wa.me/qr/JSPQJULFVQZSA1" target="_blank" class="soc-lnk" title="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://instagram.com/nithinadit" target="_blank" class="soc-lnk" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<!-- ★ External JavaScript ★ -->
+<script src="script.js"></script>
+
+</body>
+</html>
